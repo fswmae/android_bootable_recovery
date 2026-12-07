@@ -26,6 +26,7 @@
 
 #include "otautil/boot_state.h"
 #include "recovery_ui/ui.h"
+#include <optional>
 
 typedef std::pair<std::string, Device::BuiltinAction> menu_action_t;
 

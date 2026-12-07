@@ -16,6 +16,7 @@
 
 #include "volclient.h"
 #include <volume_manager/ResponseCode.h>
+#include <vector>
 
 void VolumeClient::handleEvent(int code, const std::vector<std::string>& argv) {
   // This client is only interested in volume addition/deletion

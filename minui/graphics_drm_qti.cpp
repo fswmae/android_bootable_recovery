@@ -64,6 +64,7 @@
 #include <string>
 
 #include "minui/minui.h"
+#include <vector>
 
 #define find_prop_id(_res, type, Type, obj_id, prop_name, prop_id, index) \
   do {                                                                    \

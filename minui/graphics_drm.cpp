@@ -34,6 +34,7 @@
 #include <xf86drmMode.h>
 
 #include "minui/minui.h"
+#include <vector>
 
 GRSurfaceDrm::~GRSurfaceDrm() {
   if (mmapped_buffer_) {

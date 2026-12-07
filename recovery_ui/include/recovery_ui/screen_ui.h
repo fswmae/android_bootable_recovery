@@ -27,6 +27,7 @@
 #include <vector>
 
 #include "ui.h"
+#include <mutex>
 
 // From minui/minui.h.
 class GRSurface;

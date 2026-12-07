@@ -23,6 +23,7 @@
 #include <android/binder_manager.h>
 #include <health-shim/shim.h>
 #include <healthhalutils/HealthHalUtils.h>
+#include <memory>
 
 BatteryInfo GetBatteryInfo() {
   using android::hardware::health::V2_0::get_health_service;

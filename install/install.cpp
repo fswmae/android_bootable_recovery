@@ -61,6 +61,7 @@
 #include "recovery_ui/ui.h"
 #include "recovery_utils/roots.h"
 #include "recovery_utils/thermalutil.h"
+#include <map>
 
 using namespace std::chrono_literals;
 

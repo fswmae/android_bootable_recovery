@@ -19,6 +19,7 @@
 
 #include <volume_manager/VolumeManager.h>
 #include "recovery_ui/device.h"
+#include <vector>
 
 class VolumeClient : public VolumeWatcher {
  public:

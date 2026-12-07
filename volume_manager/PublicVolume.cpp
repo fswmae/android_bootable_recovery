@@ -33,6 +33,7 @@
 
 #include <fcntl.h>
 #include <stdlib.h>
+#include <algorithm>
 #include <sys/mount.h>
 #include <sys/stat.h>
 #include <sys/sysmacros.h>

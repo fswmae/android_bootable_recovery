@@ -18,6 +18,7 @@
 #define RECOVERY_ETHERNET_UI_H
 
 #include "screen_ui.h"
+#include <vector>
 
 class EthernetRecoveryUI : public ScreenRecoveryUI {
  public:

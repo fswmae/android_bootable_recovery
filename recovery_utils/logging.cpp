@@ -39,6 +39,7 @@
 #include "otautil/dirutil.h"
 #include "otautil/paths.h"
 #include "recovery_utils/roots.h"
+#include <vector>
 
 constexpr const char* LOG_FILE = "/cache/recovery/log";
 constexpr const char* LAST_INSTALL_FILE = "/cache/recovery/last_install";

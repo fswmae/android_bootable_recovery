@@ -17,6 +17,7 @@
 #include "recovery_ui/ethernet_ui.h"
 
 #include <android-base/logging.h>
+#include <vector>
 
 void EthernetRecoveryUI::SetTitle(const std::vector<std::string>& lines) {
   ScreenRecoveryUI::SetTitle(lines);

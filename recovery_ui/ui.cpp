@@ -40,6 +40,7 @@
 
 #include "minui/minui.h"
 #include "otautil/sysutil.h"
+#include <mutex>
 
 using namespace std::chrono_literals;
 

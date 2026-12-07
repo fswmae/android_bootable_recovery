@@ -59,6 +59,7 @@ char* sFsckContext = nullptr;
 char* sFsckUntrustedContext = nullptr;
 
 #include <blkid/blkid.h>
+#include <vector>
 
 static const char* kProcFilesystems = "/proc/filesystems";
 

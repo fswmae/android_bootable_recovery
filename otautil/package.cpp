@@ -26,6 +26,8 @@
 
 #include "otautil/error_code.h"
 #include "otautil/sysutil.h"
+#include <functional>
+#include <vector>
 
 // This class wraps the package in memory, i.e. a memory mapped package, or a package loaded
 // to a string/vector.

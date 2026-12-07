@@ -19,6 +19,7 @@
 #include "install/install.h"
 #include "otautil/package.h"
 #include "recovery_ui/stub_ui.h"
+#include <vector>
 
 std::unique_ptr<Package> CreatePackage(std::vector<uint8_t>& content) {
   return Package::CreateMemoryPackage(content, [](float) -> void {});

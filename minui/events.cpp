@@ -36,6 +36,7 @@
 #include <android-base/unique_fd.h>
 
 #include "minui/minui.h"
+#include <vector>
 
 constexpr const char* INPUT_DEV_DIR = "/dev/input";
 

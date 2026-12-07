@@ -52,6 +52,8 @@
 #include "otautil/paths.h"
 #include "recovery_ui/device.h"
 #include "recovery_ui/ui.h"
+#include <mutex>
+#include <functional>
 
 enum DirectRenderManager {
     DRM_INNER,

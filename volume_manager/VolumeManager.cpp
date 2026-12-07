@@ -39,6 +39,8 @@
 #include "NetlinkManager.h"
 
 #include "sehandle.h"
+#include <mutex>
+#include <vector>
 
 struct selabel_handle* sehandle;
 

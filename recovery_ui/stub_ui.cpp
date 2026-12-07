@@ -19,6 +19,8 @@
 #include <android-base/logging.h>
 
 #include "recovery_ui/device.h"
+#include <functional>
+#include <vector>
 
 size_t StubRecoveryUI::ShowMenu(const std::vector<std::string>& /* headers */,
                                 const std::vector<std::string>& /* items */,

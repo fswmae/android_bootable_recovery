@@ -22,6 +22,7 @@
 
 #include "otautil/rangeset.h"
 #include "otautil/sysutil.h"
+#include <vector>
 
 TEST(SysUtilTest, InvalidArgs) {
   MemMapping mapping;

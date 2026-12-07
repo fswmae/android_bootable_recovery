@@ -25,6 +25,8 @@
 #include <android-base/parseint.h>
 #include <android-base/properties.h>
 #include <android-base/strings.h>
+#include <vector>
+#include <map>
 
 constexpr const char* OTA_SIDELOAD_METRICS = "ota_sideload";
 

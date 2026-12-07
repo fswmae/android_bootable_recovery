@@ -28,6 +28,7 @@
 #include <android-base/parseint.h>
 #include <android-base/stringprintf.h>
 #include <android-base/strings.h>
+#include <optional>
 
 RangeSet::RangeSet(std::vector<Range>&& pairs) {
   blocks_ = 0;

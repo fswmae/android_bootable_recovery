@@ -15,6 +15,7 @@
  */
 
 #include "install/spl_check.h"
+#include <vector>
 
 bool ViolatesSPLDowngrade(const build::tools::releasetools::OtaMetadata& metadata,
                           std::string_view current_spl) {

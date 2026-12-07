@@ -61,6 +61,7 @@
 #include "recovery_ui/ui.h"
 #include "recovery_utils/logging.h"
 #include "recovery_utils/roots.h"
+#include <functional>
 
 namespace fs = std::filesystem;
 

@@ -66,6 +66,9 @@
 #include <cutils/android_reboot.h>
 
 #include "care_map.pb.h"
+#include <functional>
+#include <vector>
+#include <map>
 
 // TODO(xunchang) remove the prefix and use a default path instead.
 constexpr const char* kDefaultCareMapPrefix = "/data/ota_package/care_map";

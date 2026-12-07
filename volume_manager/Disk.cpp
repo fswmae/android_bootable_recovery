@@ -38,6 +38,8 @@
 #include <sys/sysmacros.h>
 #include <sys/types.h>
 #include <vector>
+#include <memory>
+#include <list>
 
 using android::base::ReadFileToString;
 using android::base::WriteStringToFile;

@@ -26,6 +26,8 @@
 #include <vector>
 
 #include <volume_manager/VolumeManager.h>
+#include <memory>
+#include <list>
 
 namespace android {
 namespace volmgr {

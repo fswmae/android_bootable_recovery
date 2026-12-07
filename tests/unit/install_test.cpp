@@ -36,6 +36,7 @@
 #include "otautil/paths.h"
 #include "private/setup_commands.h"
 #include "recovery_utils/roots.h"
+#include <map>
 
 static void BuildZipArchive(const std::map<std::string, std::string>& file_map, int fd,
                             int compression_type) {
